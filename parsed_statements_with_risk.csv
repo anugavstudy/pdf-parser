@@ -1,0 +1,6 @@
+Card Member,Card Last 4,Card Variant,Statement Period,Payment Due Date,Balance To Be Paid (raw),Balance To Be Paid,High Balance Flag,Customer ID,Fraud Flag,Risk Points,Risk Severity,source_file
+QWE RTY,4569,Platinum,01/08/2025 – 30/08/2025,18/09/2025,18000.80,18000.8,False,123456789,False,0,Low,Axis Bank Credit Card Statement.pdf
+ASD FGH,5252,Black,01/10/2025 – 30/10/2025,18/11/2025,31000.80,31000.8,True,123654789,False,1,Medium,Canara Bank Credit Card Statement.pdf
+ABC PQR,1234,Gold,01/10/2025 – 30/10/2025,15/11/2025,24680.32,24680.32,True,258963147,False,1,Medium,HDFC Bank Credit Card Statement.pdf
+NOP QRS,7894,Platinum,01/09/2025 – 30/09/2025,17/10/2025,12304.80,12304.8,False,784512963,False,0,Low,ICICI Bank Credit Card Statement.pdf
+ABC DEF,4561,Silver,01/08/2025 – 30/08/2025,15/09/2025,8990.80,8990.8,False,,True,2,High,SBI Card Credit Card Statement.pdf
